@@ -1,0 +1,32 @@
+{
+  "host": "your-scp-host-ip",
+  "port": 4430,
+  "access_key": "your-access-key",
+  "secret_key": "your-secret-key",
+  "region": "cn-south-1",
+  "service": "open-api",
+  "ec2_role": "admin",
+  "app_title": "SCP云主机管理工具",
+  
+  "_comment_tenant_rules": "租户分类规则（可选配置）",
+  "tenant_rules": {
+    "project_mapping": {
+      "原租户名称": "目标租户名称"
+    },
+    "path_contains": {
+      "分组路径关键字": "目标租户名称"
+    },
+    "name_contains": {
+      "云主机名称关键字": "目标租户名称"
+    }
+  },
+  
+  "_comment_default_group_rules": "强制归入默认分组的规则（可选配置）",
+  "default_group_rules": {
+    "ips": ["10.0.0."],
+    "names": ["test-vm"],
+    "combined": [
+      {"name": "临时跳板机", "ip": "192.168.1.1"}
+    ]
+  }
+}

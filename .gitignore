@@ -1,0 +1,63 @@
+# 配置文件（包含敏感信息）
+config.json
+
+# 数据文件
+*.json
+!config.json.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+build_venv/
+ENV/
+env/
+.venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.qoder/
+
+# Excel/Word exports
+*.xlsx
+*.docx
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 图标文件（可选保留）
+# favicon.ico
+
+# PDF文档
+*.pdf
